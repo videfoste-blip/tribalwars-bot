@@ -1,0 +1,6 @@
+{
+  "name": "TW Bot Sim",
+  "description": "Simulador tático e assistente de automação profissional para o jogo Tribal Wars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
